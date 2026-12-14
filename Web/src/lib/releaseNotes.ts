@@ -7,9 +7,10 @@ export type Release = { version: string; date: string; changes: Change[] };
 export const RELEASES: Release[] = [
   {
     version: "0.4.1",
-    date: "2026-12-07",
+    date: "2026-12-14",
     changes: [
       { kind: "Fixed", text: "Behind the scenes: updated the safety filter that cleans book pages and AI drawings before they’re shown, closing a security gap." },
+      { kind: "Fixed", text: "Behind the scenes: updated two other building blocks, including a security fix for the app’s live connections." },
     ],
   },
   {
