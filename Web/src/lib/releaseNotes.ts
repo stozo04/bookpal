@@ -6,6 +6,13 @@ export type Release = { version: string; date: string; changes: Change[] };
 
 export const RELEASES: Release[] = [
   {
+    version: "0.4.2",
+    date: "2026-12-16",
+    changes: [
+      { kind: "Fixed", text: "Behind the scenes: updated the web framework the site runs on to its latest security release." },
+    ],
+  },
+  {
     version: "0.4.1",
     date: "2026-12-14",
     changes: [

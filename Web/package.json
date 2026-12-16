@@ -1,6 +1,6 @@
 {
   "name": "bookpal-web",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -17,7 +17,7 @@
     "dompurify": "^3.5.1",
     "jose": "^6.2.12",
     "jszip": "^3.10.2",
-    "next": "^16.4.5",
+    "next": "^16.5.2",
     "pdfjs-dist": "^6.4.299",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
